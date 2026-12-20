@@ -74,14 +74,14 @@ export default {
 
 .skill-link:hover {
   text-decoration: none;
-  color: rgb(155, 74, 74);
+  color: var(--accent);
   transition: 400ms;
 }
 
 /* Text styles */
 h2 {
   text-align: center;
-  color: rgb(155, 74, 74);
+  color: var(--accent);
   font-weight: bold;
 }
 

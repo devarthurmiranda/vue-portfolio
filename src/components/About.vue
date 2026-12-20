@@ -1,14 +1,11 @@
 <template>
-    <div id="about" class="container-sm container d-flex justify-content-between">
+    <div id="about" class="container-sm container">
         <div class="row">
-            <div class="col-sm description">
+            <div class="col-12 description">
                 <h2>{{ about.title }}</h2>
                 <p>{{ about.first_paragraph }}</p>
                 <p>{{ about.second_paragraph }}</p>
                 <p>{{ about.third_paragraph }}</p>
-            </div>
-            <div class="col-sm canva">
-                <img class="img-fluid" src="../assets/coding.png" alt="">
             </div>
         </div>
     </div>
@@ -41,35 +38,20 @@ export default {
 }
 
 .row {
-    margin-top: 200px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 40px;
+    margin-top: clamp(40px, 4vw, 60px);
 }
 
 .description {
-    width: 80%;
     display: flex;
     flex-direction: column;
     gap: 15px;
 }
 
-.canva {
-    text-align: center;
-}
-
-
-/* Image styles */
-.img-fluid {
-    width: 90%;
-    height: 90%;
-}
-
 /* Text styles */
 h2 {
-    color: rgb(155, 74, 74);
+    color: var(--accent);
     font-weight:600;
+    text-align: center;
 }
 
 p {
@@ -84,29 +66,12 @@ p {
         text-align: center;
     }
 
-    .row {
-        margin-top: 120px;
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-    }
-
     .description {
-        width: 100%;
         align-items: center;
     }
 
     .description p {
         text-align: center;
-    }
-
-    .canva {
-        margin-top: 30px;
-    }
-
-    .img-fluid {
-        width: 80%;
-        max-width: 260px;
     }
 }
 </style>

@@ -13,11 +13,11 @@
                         <a class="nav-link" href="#about">About Me</a>
                     </li>
                     <li class="nav-item ms-auto mx-2">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item ms-auto mx-2">
                         <a class="nav-link" href="#organizations">Companies</a>
                     </li>
-                    <!--<li class="nav-item ms-auto mx-2">
-                        <a class="nav-link" href="#projects">Projects</a>
-                    </li>-->
                     <li class="nav-item ms-auto mx-2">
                         <a class="nav-link" href="#skills">Tech Skills</a>
                     </li>
@@ -65,7 +65,7 @@ export default {
 
 .navbar a:hover {
     text-decoration: none;
-    color: rgb(155, 74, 74);
+    color: var(--accent);
 }
 
 @media screen and (max-width: 768px) {

@@ -2,8 +2,8 @@
   <Navbar />
   <Intro />
   <About />
-  <Organizations />
   <Projects />
+  <Organizations />
   <Skills />
   <Footer />
 </template>
@@ -14,7 +14,7 @@ import Intro from './components/Intro.vue'
 import About from './components/About.vue'
 import Organizations from './components/Organizations.vue';
 import Skills from './components/Skills.vue';
-//import Projects from './components/Projects.vue';
+import Projects from './components/Projects.vue';
 import Footer from './components/Footer.vue';
 
 export default {
@@ -23,8 +23,8 @@ export default {
     Navbar,
     Intro,
     About,
+    Projects,
     Organizations,
-  //  Projects,
     Skills,
     Footer
   },
@@ -40,6 +40,14 @@ export default {
 </script>
 
 <style>
+/** Accent colors (navy) */
+:root {
+  --accent: #4a82d9; /* titles and link hover: lighter, to stay readable on the dark background */
+  --accent-border: #1f4f9e;
+  --accent-border-hover: #2f6bcc;
+  --accent-glow: rgba(31, 79, 158, 0.25);
+}
+
 /**App Style */
 #app {
   font-family: Avenir, Helvetica, Arial, sans-serif;

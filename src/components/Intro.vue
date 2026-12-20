@@ -2,7 +2,7 @@
     <div class="intro container-sm">
         <div class="intro-content">
             <div class="image-me">
-                <img class="img-fluid" src="../assets/euu.png" alt="Profile" />
+                <img class="img-fluid" src="../assets/profile.jpg" alt="Profile" />
             </div>
             <div class="presentation">
                 <h1>{{ intro.title }}</h1>
@@ -78,13 +78,14 @@ export default {
 
 .img-fluid:hover {
     transition: 400ms;
-    border: 5px solid rgb(155, 74, 74);
+    border: 5px solid var(--accent-border-hover);
 }
 
 
 /** Text styles */
 .presentation h1 {
-    font-size: 40px;
+    font-size: 34px;
+    white-space: nowrap;
     color: #ffffff;
     font-weight: 600;
 
@@ -93,6 +94,25 @@ export default {
 .presentation p {
     font-size: 18px;
     color: #ffffff;
+}
+
+@media screen and (min-width: 769px) {
+    .intro-content {
+        gap: 60px;
+    }
+
+    .image-me {
+        flex: 0 0 36%;
+    }
+
+    .image-me .img-fluid {
+        width: 100%;
+    }
+
+    .presentation {
+        flex: 1;
+        padding-top: 0;
+    }
 }
 
 @media screen and (max-width: 768px) {
